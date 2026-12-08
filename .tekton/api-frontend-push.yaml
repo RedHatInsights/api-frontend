@@ -26,6 +26,8 @@ spec:
     value: quay.io/redhat-user-workloads/rh-platform-experien-tenant/api-frontend/api-frontend:{{revision}}
   - name: dockerfile
     value: build-tools/Dockerfile.hermetic
+  - name: path-context
+    value: .
   - name: hermetic
     value: "true"
   - name: prefetch-input
